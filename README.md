@@ -4,4 +4,4 @@ Subject: Java Programming
 
 Files:
 - ticket.java
-- Output Screenshot
+- image.png
