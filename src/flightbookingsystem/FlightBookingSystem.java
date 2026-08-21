@@ -11,7 +11,7 @@ public class FlightBookingSystem {
     private static final String USER = "root";
 
     // CHANGE THIS to your MySQL root password
-    private static final String PASSWORD = "root";
+    private static final String PASSWORD = "password";
 
     private static final Scanner scanner = new Scanner(System.in);
 
